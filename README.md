@@ -1,8 +1,12 @@
 # AmiAmi Clean Grid
 
+**简体中文** · [日本語](README.ja.md)
+
+あみあみ日本サイトの商品一覧を、画面幅に合わせて 2〜5 列で表示する Stylus 用のスタイルです。
+
 **把 AmiAmi 日本站的商品列表排成更紧凑的网格。** 宽屏并排看五件商品，小窗口自动减到两列。保留站内搜索、筛选、排序和分页。
 
-[安装 UserCSS](https://raw.githubusercontent.com/misaka-mikoto2/AmiAmi-Clean/main/AmiAmi-Clean.user.css) · [查看样式](AmiAmi-Clean.user.css) · v1.0.1
+[安装 UserCSS](https://raw.githubusercontent.com/misaka-mikoto2/AmiAmi-Clean/main/AmiAmi-Clean.user.css) · [查看样式](AmiAmi-Clean.user.css) · v1.0.2
 
 ## 安装
 
@@ -19,9 +23,9 @@
 
 以上为本地模拟列表的测试结果。样式隐藏部分宣传位，商品图片和库存信息仍由原站提供。修改样式顶部的 `--ami-surface` 与 `--ami-panel` 可调整面板透明度。将 rgba 最后一项设为 1 即为不透明。
 
-## 日本語
+## 适用范围
 
-AmiAmi 日本サイトの商品一覧を、画面幅に合わせて 2〜5 列で表示します。Stylus をインストールした後、[スタイルを追加](https://raw.githubusercontent.com/misaka-mikoto2/AmiAmi-Clean/main/AmiAmi-Clean.user.css)して一覧ページを再読み込みしてください。検索・絞り込み・並べ替えはそのまま使えます。注文画面や決済画面には適用されません。
+这款非官方样式只作用于 `https://slist.amiami.jp/top/search/` 下的列表页面，不影响订单和结账页面。样式不含脚本，也不加载外部资源。安装说明提供中日双语，商品名、价格和库存信息按原站显示。
 
 ## English
 
